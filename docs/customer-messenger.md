@@ -27,7 +27,7 @@ configuration is required.
 
 ## Agent replies
 
-In SDK 3.9.0 and later on iOS, the same Messenger thread can contain replies from
+In SDK 3.9.1 and later on iOS, the same Messenger thread can contain replies from
 your team's configured BTX agent. The header uses its customer-visible name;
 the thread shows when the agent is responding or waiting for the team.
 

@@ -67,7 +67,7 @@
 https://github.com/secondcontext/btx-ios-sdk.git
 ```
 
-Select **3.9.0 or later** and add the **BTXClientKit** product to your app target.
+Select **3.9.1 or later** and add the **BTXClientKit** product to your app target.
 
 **2. Configure and identify**
 
