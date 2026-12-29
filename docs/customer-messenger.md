@@ -25,6 +25,24 @@ conversation UI and is removed as soon as an operator reply arrives. Project
 administrators control the enabled state, message, and delay in BTX; no host-app
 configuration is required.
 
+## Agent replies
+
+In SDK 3.9.0 and later on iOS, the same Messenger thread can contain replies from
+your team's configured BTX agent. The header uses its customer-visible name;
+the thread shows when the agent is responding or waiting for the team.
+
+When a reply offers short choices, right-aligned pills let the customer send one
+as their next message. Choices are optional: typing and attachments remain
+available. Choices disappear after selection or when a newer message arrives.
+
+An agent can send proposed screenshot mockups as image attachments when that
+capability is configured in BTX. Customers can open an image and respond in the
+same thread. These images are proposals, not changes to the host app.
+
+Existing Messenger configuration and customer identification enable this
+presentation. Configure and assign an agent in BTX to receive agent replies;
+upgrading the SDK does not assign an agent by itself.
+
 ## Reply alerts and unread badges
 
 In SDK 3.8.1, the first successful history sync quietly restores existing unread
