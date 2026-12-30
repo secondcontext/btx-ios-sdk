@@ -44,11 +44,11 @@ Captured media stays local until the customer sends the report. Dismissing the
 composer discards the draft. The SDK retries saved reports while the app is active
 and after relaunch; local acceptance is separate from successful server delivery.
 
-The report becomes a replyable feedback thread in BTX. In SDK 3.9.1 and later,
-the delivered confirmation offers **Open thread** while it is visible. This opens
-that report in Messenger so the customer can continue with an agent or your team.
-Replies use the same [Customer Messenger](customer-messenger.md#agent-replies)
-and [push lifecycle](push-notifications.md).
+The SDK briefly shows the Liquid Glass “Thank you for the feedback.” confirmation
+after saving the report locally. It does not expose delivery states or a thread
+button in this confirmation. The report becomes a replyable feedback thread in
+BTX; agent and team replies use the existing [Customer Messenger](customer-messenger.md#agent-replies)
+message banner and [push lifecycle](push-notifications.md).
 
 ## Open feedback from a button
 

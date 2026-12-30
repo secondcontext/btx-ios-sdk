@@ -67,7 +67,7 @@
 https://github.com/secondcontext/btx-ios-sdk.git
 ```
 
-Select **3.9.1 or later** and add the **BTXClientKit** product to your app target.
+Select **3.9.2 or later** and add the **BTXClientKit** product to your app target.
 
 **2. Configure and identify**
 
@@ -77,7 +77,9 @@ the signed-in customer.
 **3. Open Customer Messenger**
 
 Send a message from your app, reply from BTX, and see the thread update in the app.
-On iOS, agent replies can include quick reply choices and proposed images. See
+On iOS, feedback submission shows the brief Liquid Glass thank-you confirmation;
+agent replies use the existing message banner. Replies can include quick choices
+and proposed images, and incoming activity preserves your reading position. See
 [Customer Messenger](docs/customer-messenger.md#agent-replies) for the experience.
 Messaging works without push setup while the app is running. On macOS with SDK
 3.5.1 or later, an unread reply can show a toast in a visible registered window

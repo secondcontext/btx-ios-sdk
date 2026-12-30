@@ -28,8 +28,11 @@ configuration is required.
 ## Agent replies
 
 In SDK 3.9.1 and later on iOS, the same Messenger thread can contain replies from
-your team's configured BTX agent. The header uses its customer-visible name;
-the thread shows when the agent is responding or waiting for the team.
+your team's configured BTX agent. The header uses the current assignee’s
+customer-visible name. The thread shows the existing typing indicator while the
+agent responds; SDK 3.9.2 uses a quiet centered “Sent to the team” note for a
+confirmed handoff. New activity preserves the reading position above the latest
+messages, and follows along near the bottom or after the customer sends.
 
 When a reply offers short choices, right-aligned pills let the customer send one
 as their next message. Choices are optional: typing and attachments remain

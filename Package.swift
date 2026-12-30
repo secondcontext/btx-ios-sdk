@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BTXClientKit",
-            url: "https://github.com/secondcontext/btx-ios-sdk/releases/download/3.9.1/BTXClientKit.xcframework.zip",
-            checksum: "69525d72eb2f08ccf25a37d02f06878a0e89a989f33559df3ff3b410b2175fe8"
+            url: "https://github.com/secondcontext/btx-ios-sdk/releases/download/3.9.2/BTXClientKit.xcframework.zip",
+            checksum: "61c8791735c1d4ef118fffc9ae44d61f0b7b8c32ccc4513028e6c9bc88362fa5"
         ),
     ]
 )
